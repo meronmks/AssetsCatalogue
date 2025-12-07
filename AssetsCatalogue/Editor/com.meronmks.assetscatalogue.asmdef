@@ -1,0 +1,16 @@
+{
+    "name": "com.meronmks.assetscatalogue",
+    "rootNamespace": "com.meronmks.assetscatalogue",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

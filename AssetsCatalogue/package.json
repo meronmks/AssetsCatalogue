@@ -1,0 +1,24 @@
+{
+  "name": "com.meronmks.assetscatalogue",
+  "version": "0.0.0-alpha.1",
+  "displayName": "Assets Catalogue",
+  "unity": "2022.3",
+  "description": "",
+  "keywords": [
+    "Tool",
+    "Unity"
+  ],
+  "author": {
+    "name": "meronmks",
+    "email": "meronmks.8914@gmail.com",
+    "url": "https://github.com/meronmks/"
+  },
+  "license": "",
+  "private": true,
+  "url": "https://github.com/meronmks/assets_catalogue",
+  "repo": "https://meronmks.github.io/vpm-repos/vpm.json",
+  "dependencies": {
+  },
+  "vpmDependencies": {
+  }
+}
